@@ -1,5 +1,5 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "username": "GabrielTIAlef",
   "public_repositories": 9,
   "languages": {
@@ -15,6 +15,11 @@
   "days": [
     {
       "date": "2027-01-01",
+      "level": 0,
+      "count": 0
+    },
+    {
+      "date": "2027-01-02",
       "level": 0,
       "count": 0
     }
